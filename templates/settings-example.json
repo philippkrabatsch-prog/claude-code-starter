@@ -1,0 +1,21 @@
+{
+  "hooks": {
+    "PreToolCall": [
+      {
+        "matcher": "Bash|Write|Edit",
+        "command": "~/.claude/hooks/pre-tool-guard.sh \"$TOOL_NAME\""
+      }
+    ],
+    "PostToolCall": [],
+    "SessionStop": []
+  },
+  "permissions": {
+    "allow": [
+      "Read",
+      "Glob",
+      "Grep",
+      "WebFetch"
+    ],
+    "deny": []
+  }
+}
